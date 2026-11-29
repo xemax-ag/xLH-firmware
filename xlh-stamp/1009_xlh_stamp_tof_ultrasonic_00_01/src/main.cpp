@@ -30,11 +30,11 @@ void setup()
     pinMode(GPIO_TOUCH_BTN, INPUT);
     EEPROM.begin(1);
     //Serial.begin(921600);
-	ultrasonic.setup();
+	//ultrasonic.setup();
 
-    // Wire1.begin(G38, G39, 400000L);
+    Wire1.begin(G38, G39, 400000L);
     Wire.begin(G2, G1, 400000L);
-    //tof.setBus(&Wire);
+    tof.setBus(&Wire1);
     tof.setTimeout(500);
     tof.init();
     tof.startContinuous();
@@ -102,7 +102,8 @@ void loop_ultrasonic(void *pvParameters)
 {
 	while (1)
 	{
-		ultrasonic.loop();
+		//ultrasonic.loop();
+        delay(10);
 	}
 }
 

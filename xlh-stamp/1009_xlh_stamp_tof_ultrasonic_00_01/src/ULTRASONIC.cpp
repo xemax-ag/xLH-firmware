@@ -13,7 +13,7 @@ ULTRASONIC::ULTRASONIC(void) { ; }
 void ULTRASONIC::setup(void)
 {
 	//Wire1.begin(G38, G39, 200000L);
-	sensor_sonic.begin(&Wire1, SENS_SONIC_ADDR, G38, G39, 200000L);
+	sensor_sonic.begin(&Wire, SENS_SONIC_ADDR, G38, G39, 200000L);
 }
 
 
